@@ -1,1 +1,1 @@
-Welcome to the `medical` wiki!
+Welcome to the [`medical`](http://xiweicheng.github.io/medical) wiki!
