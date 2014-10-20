@@ -1,1 +1,1 @@
-Welcome to the [`medical`](http://czs.github.io/lhjz) wiki!
+# Welcome to the [`lhjz`](http://czs.github.io/lhjz) wiki!
